@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Craigslist Brasília - Classificados</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo-link" aria-label="Página inicial Craigslist Brasília">
+        <img src="img/OIP.webp" alt="Logo Craigslist" class="logo" />
+      </a>
+      <h1>Craigslist Brasília</h1>
+
+    <!-- Barra de pesquisa -->
+     <form class="search-form" role="search" action="/buscar" method="get" aria-label="Pesquisar anúncios">
+      <label for="search-input" class="visually-hidden">Pesquisar anúncios</label>
+      <input id="search-input" name="q" type="search" placeholder="Pesquisar por item, cidade, palavra-chave..." aria-label="Pesquisar" />
+      <button type="submit" class="btn-icon" aria-label="Buscar">🔍</button>
+    </form>
+
+    <!-- Botões de ação -->
+    <div class="action-buttons">
+      <a href="/postar" class="btn btn-primary">Postar anúncio</a>
+
+      <div class="account-wrapper">
+        <button id="account-btn" class="btn btn-secondary" aria-haspopup="true" aria-expanded="false" aria-controls="account-menu">
+          Entrar / Conta
+        </button>
+        <div id="account-menu" class="account-menu" role="menu" aria-hidden="true">
+          <a href="/login" role="menuitem">Entrar</a>
+          <a href="/registrar" role="menuitem">Criar conta</a>
+          <a href="/meus-anuncios" role="menuitem">Meus anúncios</a>
+        </div>
+      </div>
+    </div>
+  </div>
+    </div>
+    <nav aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="#">A Venda</a></li>
+        <li><a href="#">Foruns</a></li>
+        <li><a href="#">Empregos</a></li>
+        <li><a href="#">Serviços</a></li>
+        <li><a href="#">Comunidade</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Categorias -->
+    <section aria-label="Categorias principais" class="categories-section">
+      <h2>Categorias</h2>
+      <ul class="categories-list">
+        <li class="category-card">
+          <img src="img/eletronicos.png" alt="Eletrônicos" />
+          <a href="#">Eletrônicos</a>
+        </li>
+        <li class="category-card">
+          <img src="img/moveis.png" alt="Móveis" />
+          <a href="#">Móveis</a>
+        </li>
+        <li class="category-card">
+          <img src="img/veiculos.png" alt="Veículos" />
+          <a href="#">Veículos</a>
+        </li>
+        <li class="category-card">
+          <img src="img/imoveis.png" alt="Imóveis" />
+          <a href="#">Imóveis</a>
+        </li>
+        <li class="category-card">
+          <img src="img/empregos.png" alt="Empregos" />
+          <a href="#">Empregos</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Informações adicionais -->
+    <aside aria-label="Informações adicionais" class="sidebar">
+      <h2>Informações adicionais</h2>
+      <ul class="info-list">
+        <li class="category-card">
+          <a href="#">Contato</a>
+        </li>
+        <li class="category-card">
+          <a href="#">Ajuda</a>
+        </li>
+        <li class="category-card">
+          <a href="#">Políticas do site</a>
+        </li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Craigslist Brasília. Todos os direitos reservados.</p>
+    <nav aria-label="Links do rodapé">
+      <a href="#">Contato</a> |
+      <a href="#">Ajuda</a> |
+      <a href="#">Políticas do Site</a>
+    </nav>
+  </footer>
+</body>
+</html>
